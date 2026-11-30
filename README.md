@@ -5,12 +5,12 @@
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/12683/badge)](https://www.bestpractices.dev/projects/12683)
 
 # JexxaAdapters — Reusable Infrastructure for Ports & Adapters Applications
-**Quick links:** [Motivation](#motivation) · [When to Use](#when-to-use-jexxaadapters) · [Quickstart](#quickstart) · [Modules](#modules) · [Capabilities](#capabilities) · [Build from source](#build-from-source)
+**Quick links:** [Motivation](#motivation) · [When to Use](#when-to-use-jexxaadapters) · [Quickstart](#quickstart) · [Modules](#modules) · [Examples](#examples) · [Capabilities](#capabilities) · [Build from source](#build-from-source)
 
 ## Motivation
 
 **JexxaAdapters** is a lightweight, modular Java library providing reusable infrastructure components for [Jexxa](https://github.com/jexxa-projects/Jexxa), [JLegMed](https://github.com/jexxa-projects/JLegMed), and any other Java application: ready-to-use infrastructure adapters, established integration patterns, and common utilities.
-
+2
 It is **not a framework** and does not compete with ecosystems like Spring Boot or Quarkus. There is no reflection magic, no bytecode generation, and no mandatory DI container—just plain Java components with minimal transitive dependencies that you can use standalone or alongside your existing stack.
 
 > Application-specific logic stays in your application. Technical details such as JDBC, JMS, Kafka, S3, or Micrometer stay in lightweight adapters that you do not have to write yourself.
@@ -101,7 +101,7 @@ If you only need a single adapter, you can declare it directly with an explicit 
     <dependency>
         <groupId>io.jexxa.adapters</groupId>
         <artifactId>adapter-rest</artifactId>
-        <version>10.0.0-RC2</version>
+        <version>5.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -113,7 +113,7 @@ If you only need a single adapter, you can declare it directly with an explicit 
 
 ```groovy
 dependencies {
-    implementation 'io.jexxa.adapters:adapter-rest:10.0.0-RC2'
+    implementation 'io.jexxa.adapters:adapter-rest:5.0.0'
 }
 ```
 
@@ -140,7 +140,7 @@ dependencies {
 
 ## Examples
 
-- [Driving adapter tests](adapter-rest/src/test/java/io/jexxa/adapters/rest/RESTfulRPCAdapterIT.java )
+- [Jexxa](https://github.com/jexxa-projects/Jexxa)
 - [JexxaTutorials](https://github.com/jexxa-projects/JexxaTutorials): complete applications using these adapters
 - [JLegMed](https://github.com/jexxa-projects/JLegMed): reusable processing components and integrations
 
