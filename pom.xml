@@ -64,7 +64,7 @@
     <awaitility.version>4.3.0</awaitility.version>
     <jackson.bom.version>3.3.0</jackson.bom.version>
     <netty.bom.version>4.2.21.Final</netty.bom.version>
-    <netty.bom.version>4.2.20.Final</netty.bom.version>
+    <netty.bom.version>4.2.21.Final</netty.bom.version>
     <unirest.java.version>3.14.5</unirest.java.version>
 
     <!-- server-name used in mavens settings.xml to find to your repository credentials -->
