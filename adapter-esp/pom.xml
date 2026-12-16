@@ -11,7 +11,7 @@
 
     <name>ESP Adapter</name>
     <properties>
-        <jackson2.bom.version>2.23.0</jackson2.bom.version>
+        <jackson2.bom.version>2.23.1</jackson2.bom.version>
     </properties>
 
     <dependencyManagement>
