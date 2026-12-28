@@ -66,7 +66,8 @@
     <netty.bom.version>4.2.22.Final</netty.bom.version>
     <netty.bom.version>4.2.22.Final</netty.bom.version>
     <unirest.java.version>3.14.5</unirest.java.version>
-
+    <lz4-java.version>1.17.0</lz4-java.version>
+    <zstd-jni.version>1.6.0-3</zstd-jni.version>
     <!-- server-name used in mavens settings.xml to find to your repository credentials -->
     <project.scm.id>github</project.scm.id>
 
