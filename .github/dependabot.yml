@@ -3,7 +3,9 @@ updates:
   # Enable version updates for maven
   - package-ecosystem: "maven"
     # Look for `pom.xml` in the `root` directory
-    directory: "/"
+    directories:
+      - "/"
+      - "/*"
     open-pull-requests-limit: 10
     # Check for updates once daily
     schedule:
