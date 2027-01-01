@@ -234,4 +234,4 @@ This project is built and maintained using **Free/Libre Open Source Software (FL
 
 - Code: [Apache License 2.0](LICENSE) ([plain-language overview](https://www.tldrlegal.com/license/apache-license-2-0-apache-2-0))
 - Documentation: [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
-- © 2023–2026 Michael Repplinger
+- © 2023–2027 Michael Repplinger
